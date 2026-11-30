@@ -29,3 +29,13 @@ Rerun from the project root with `conda run -n feature-selection python -B -m de
 4. Verified all 120 fits, the plots, and the exact match between the 60-feature scores and Phase 2.
 
 Rerun from the project root with `conda run -n feature-selection python -B -m feature_ranking_1`.
+
+### Phase 3.1 tuning follow-up
+
+1. Added a 40-configuration Gini grid for each feature and each top-k subset. Each search chooses its own settings by validation AP.
+2. Added a fixed-settings sweep using the new ranking to measure the effect of changing feature order and membership.
+3. Ran 4,800 candidate fits with four worker processes. Recorded candidate validation AP and selected-model scores in `results/feature_ranking_1_tuned.json`. Saved three comparison plots.
+4. Found 58 rank changes. The new ranking with fixed settings selected 25 features (validation AP 0.6143, test AP 0.4112). Per-subset tuning selected 10 features (validation AP 0.6592, test AP 0.5949).
+5. Verified all 180 reported models and that the original results reproduce byte for byte.
+
+Run the tuning follow-up with `conda run -n feature-selection python -B -m feature_ranking_1 --tuned`.
