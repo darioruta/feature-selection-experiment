@@ -1,0 +1,547 @@
+{
+  "selection_metric": "validation.average_precision",
+  "splits": {
+    "train": {
+      "samples": 3000,
+      "positives": 150,
+      "positive_rate": 0.05
+    },
+    "validation": {
+      "samples": 1000,
+      "positives": 50,
+      "positive_rate": 0.05
+    },
+    "test": {
+      "samples": 1000,
+      "positives": 50,
+      "positive_rate": 0.05
+    }
+  },
+  "best_trial": {
+    "parameters": {
+      "criterion": "gini",
+      "max_depth": null,
+      "min_samples_leaf": 25,
+      "class_weight": "balanced",
+      "random_state": 42
+    },
+    "train": {
+      "average_precision": 0.7162641051835776,
+      "roc_auc": 0.9756573099415204
+    },
+    "validation": {
+      "average_precision": 0.5559659225774087,
+      "roc_auc": 0.9277473684210527
+    },
+    "test": {
+      "average_precision": 0.46743214867537763,
+      "roc_auc": 0.8638315789473683
+    }
+  },
+  "trials": [
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 2,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.29773913941883856,
+        "roc_auc": 0.7398654970760234
+      },
+      "validation": {
+        "average_precision": 0.2179480885818404,
+        "roc_auc": 0.7010842105263158
+      },
+      "test": {
+        "average_precision": 0.1404745050450572,
+        "roc_auc": 0.7035684210526316
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.20247523265593526,
+        "roc_auc": 0.8709719298245615
+      },
+      "validation": {
+        "average_precision": 0.16591066163992663,
+        "roc_auc": 0.8251263157894737
+      },
+      "test": {
+        "average_precision": 0.18363189529899898,
+        "roc_auc": 0.8307894736842105
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 10,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.30134003340352156,
+        "roc_auc": 0.7491461988304093
+      },
+      "validation": {
+        "average_precision": 0.22713222393194288,
+        "roc_auc": 0.7116842105263158
+      },
+      "test": {
+        "average_precision": 0.13375058377362525,
+        "roc_auc": 0.6984105263157895
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.19949476532029992,
+        "roc_auc": 0.8696456140350878
+      },
+      "validation": {
+        "average_precision": 0.1658660968171962,
+        "roc_auc": 0.8248631578947367
+      },
+      "test": {
+        "average_precision": 0.18363189529899898,
+        "roc_auc": 0.8307894736842105
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.3713942858113286,
+        "roc_auc": 0.7650280701754386
+      },
+      "validation": {
+        "average_precision": 0.3138696783679076,
+        "roc_auc": 0.7326315789473684
+      },
+      "test": {
+        "average_precision": 0.21558053111605735,
+        "roc_auc": 0.7275473684210527
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 25,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.19923973058116276,
+        "roc_auc": 0.8686105263157895
+      },
+      "validation": {
+        "average_precision": 0.1656898327822428,
+        "roc_auc": 0.8238105263157895
+      },
+      "test": {
+        "average_precision": 0.1835368369547147,
+        "roc_auc": 0.8299473684210525
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.5485418586590088,
+        "roc_auc": 0.8520187134502923
+      },
+      "validation": {
+        "average_precision": 0.3910975905170363,
+        "roc_auc": 0.7858421052631579
+      },
+      "test": {
+        "average_precision": 0.3135095019071884,
+        "roc_auc": 0.7828736842105263
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.49625515214703486,
+        "roc_auc": 0.9603555555555555
+      },
+      "validation": {
+        "average_precision": 0.33871821612400566,
+        "roc_auc": 0.9011263157894736
+      },
+      "test": {
+        "average_precision": 0.2927259278528729,
+        "roc_auc": 0.8460947368421053
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.582906560562156,
+        "roc_auc": 0.9007380116959064
+      },
+      "validation": {
+        "average_precision": 0.4944184402590277,
+        "roc_auc": 0.8648000000000001
+      },
+      "test": {
+        "average_precision": 0.41026696967192794,
+        "roc_auc": 0.8543052631578947
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.4736084098035742,
+        "roc_auc": 0.9584947368421052
+      },
+      "validation": {
+        "average_precision": 0.3638523022591288,
+        "roc_auc": 0.9201473684210526
+      },
+      "test": {
+        "average_precision": 0.2983873938644752,
+        "roc_auc": 0.8469684210526316
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 25,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.6054638319028368,
+        "roc_auc": 0.9085169590643276
+      },
+      "validation": {
+        "average_precision": 0.4793576967919643,
+        "roc_auc": 0.8823052631578947
+      },
+      "test": {
+        "average_precision": 0.41567840135785755,
+        "roc_auc": 0.8586842105263157
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 25,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.4279385385066254,
+        "roc_auc": 0.9523988304093567
+      },
+      "validation": {
+        "average_precision": 0.33269510787033185,
+        "roc_auc": 0.9126210526315788
+      },
+      "test": {
+        "average_precision": 0.2905050515146087,
+        "roc_auc": 0.8419368421052631
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.813550712069787,
+        "roc_auc": 0.9297391812865496
+      },
+      "validation": {
+        "average_precision": 0.40537624318939386,
+        "roc_auc": 0.7355157894736841
+      },
+      "test": {
+        "average_precision": 0.3552427368360318,
+        "roc_auc": 0.6768631578947369
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.7666241603907002,
+        "roc_auc": 0.9901730994152047
+      },
+      "validation": {
+        "average_precision": 0.31589952153110046,
+        "roc_auc": 0.8047263157894737
+      },
+      "test": {
+        "average_precision": 0.3068560606060606,
+        "roc_auc": 0.7770315789473684
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.837615921780441,
+        "roc_auc": 0.9851614035087719
+      },
+      "validation": {
+        "average_precision": 0.5087090341757857,
+        "roc_auc": 0.8522526315789474
+      },
+      "test": {
+        "average_precision": 0.49028512383129563,
+        "roc_auc": 0.8254421052631578
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.7255581689743944,
+        "roc_auc": 0.9871695906432748
+      },
+      "validation": {
+        "average_precision": 0.4064094919774417,
+        "roc_auc": 0.8717578947368421
+      },
+      "test": {
+        "average_precision": 0.4133130410801219,
+        "roc_auc": 0.8515052631578947
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 25,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.7138258130591466,
+        "roc_auc": 0.9749695906432749
+      },
+      "validation": {
+        "average_precision": 0.4939030828063326,
+        "roc_auc": 0.8666631578947369
+      },
+      "test": {
+        "average_precision": 0.45996907242484475,
+        "roc_auc": 0.8335578947368422
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 25,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.6542160592714853,
+        "roc_auc": 0.9719602339181286
+      },
+      "validation": {
+        "average_precision": 0.470823992976268,
+        "roc_auc": 0.9248421052631579
+      },
+      "test": {
+        "average_precision": 0.4463665982727517,
+        "roc_auc": 0.8622210526315789
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.9734464513774859,
+        "roc_auc": 0.9990736842105263
+      },
+      "validation": {
+        "average_precision": 0.3358470744680851,
+        "roc_auc": 0.7740526315789473
+      },
+      "test": {
+        "average_precision": 0.34551282051282056,
+        "roc_auc": 0.7397368421052631
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.9975286244154169,
+        "roc_auc": 0.9999239766081871
+      },
+      "validation": {
+        "average_precision": 0.27922222222222226,
+        "roc_auc": 0.7191368421052631
+      },
+      "test": {
+        "average_precision": 0.2917272727272727,
+        "roc_auc": 0.7026421052631577
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.8480291122276231,
+        "roc_auc": 0.990038596491228
+      },
+      "validation": {
+        "average_precision": 0.4943473143619278,
+        "roc_auc": 0.8147052631578948
+      },
+      "test": {
+        "average_precision": 0.4781073848306539,
+        "roc_auc": 0.7840105263157895
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.8865092495738378,
+        "roc_auc": 0.9936596491228071
+      },
+      "validation": {
+        "average_precision": 0.4430935837471763,
+        "roc_auc": 0.8768
+      },
+      "test": {
+        "average_precision": 0.4489484800823466,
+        "roc_auc": 0.8481894736842105
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_leaf": 25,
+        "class_weight": null,
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.717323821922299,
+        "roc_auc": 0.9776222222222222
+      },
+      "validation": {
+        "average_precision": 0.49873536415262854,
+        "roc_auc": 0.8700842105263157
+      },
+      "test": {
+        "average_precision": 0.4587198735521889,
+        "roc_auc": 0.8391684210526315
+      }
+    },
+    {
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": null,
+        "min_samples_leaf": 25,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "train": {
+        "average_precision": 0.7162641051835776,
+        "roc_auc": 0.9756573099415204
+      },
+      "validation": {
+        "average_precision": 0.5559659225774087,
+        "roc_auc": 0.9277473684210527
+      },
+      "test": {
+        "average_precision": 0.46743214867537763,
+        "roc_auc": 0.8638315789473683
+      }
+    }
+  ]
+}

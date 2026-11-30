@@ -1,0 +1,22 @@
+# Working history
+
+## 2026-11-30 · Phase 1
+
+1. Checked the workspace and confirmed Conda was available. Python.org listed Python 3.15.2 as the latest stable release.
+2. Created the `feature-selection` Conda environment with Python 3.15.2 and pip from conda-forge.
+3. Installed scikit-learn and SHAP. Pinned all installed Python packages in `requirements.txt`.
+4. Generated `data/synthetic_classification.csv` with seed 42. It has 5,000 rows, 60 features (8 informative, 8 redundant, 44 noise), and a binary `target`.
+5. Verified 4,750 negatives and 250 positives, finite feature values, and byte-for-byte regeneration. Checked that scikit-learn and SHAP import and that the installed packages match `requirements.txt`.
+
+Regenerate from the project root with `conda run -n feature-selection python -B -m data.generate_dataset`.
+
+## 2026-11-30 · Phase 2
+
+1. Chose a stratified 60/20/20 split with seed 42. The numeric dataset needs no imputation, encoding, or scaling.
+2. Implemented a grid search over depth, minimum leaf size, and class weighting for Gini trees. Select by validation average precision, then score every trial on test.
+3. Installed Matplotlib for the evaluation plots and updated `requirements.txt`.
+4. Ran all 24 trials. The selected tree uses balanced class weights, 25 samples per leaf minimum, and no depth cap. Validation AP was 0.5560 and test AP was 0.4674.
+5. Saved all scores to `results/decision_tree_metrics.json` and three plots to `results/plots/`. Verified split sizes, class balance, trial scores, and dependency pins.
+6. Moved the dataset generator to `data/` and updated the model import and regeneration command. Verified that the regenerated CSV and decision tree metrics match the existing files.
+
+Rerun from the project root with `conda run -n feature-selection python -B -m decision_tree`.
