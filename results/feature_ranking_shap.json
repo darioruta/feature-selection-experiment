@@ -1,0 +1,933 @@
+{
+  "tree_parameters": {
+    "criterion": "gini",
+    "max_depth": null,
+    "min_samples_leaf": 25,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "shap": {
+    "feature_perturbation": "tree_path_dependent",
+    "explained_split": "validation",
+    "validation_rows": 1000,
+    "positive_class": 1,
+    "base_probability": 0.5000000000000039,
+    "max_probability_reconstruction_error": 2.4924506902834764e-14,
+    "features_with_nonzero_mean_abs_shap": 19,
+    "rank_ties": "average"
+  },
+  "waterfall_example": {
+    "selection": "Actual positive closest to the median model probability among validation positives",
+    "dataset_row_index": 281,
+    "actual_class": 1,
+    "predicted_class_1_probability": 0.9758308157099699
+  },
+  "ranking_comparison": {
+    "fixed": {
+      "spearman_rho": 0.3026219913872683,
+      "top_k_overlap": {
+        "5": {
+          "overlap_count": 2,
+          "shared_features": [
+            "feature_21",
+            "feature_43"
+          ]
+        },
+        "10": {
+          "overlap_count": 3,
+          "shared_features": [
+            "feature_47",
+            "feature_21",
+            "feature_43"
+          ]
+        },
+        "15": {
+          "overlap_count": 6,
+          "shared_features": [
+            "feature_47",
+            "feature_21",
+            "feature_43",
+            "feature_46",
+            "feature_41",
+            "feature_14"
+          ]
+        }
+      }
+    },
+    "tuned": {
+      "spearman_rho": 0.27460891875328886,
+      "top_k_overlap": {
+        "5": {
+          "overlap_count": 3,
+          "shared_features": [
+            "feature_47",
+            "feature_21",
+            "feature_43"
+          ]
+        },
+        "10": {
+          "overlap_count": 3,
+          "shared_features": [
+            "feature_47",
+            "feature_21",
+            "feature_43"
+          ]
+        },
+        "15": {
+          "overlap_count": 7,
+          "shared_features": [
+            "feature_47",
+            "feature_21",
+            "feature_43",
+            "feature_41",
+            "feature_14",
+            "feature_36",
+            "feature_06"
+          ]
+        }
+      }
+    }
+  },
+  "shap_ranking": [
+    {
+      "feature": "feature_47",
+      "shap_rank": 1.0,
+      "mean_abs_shap": 0.1901116106016853,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 7,
+        "validation_ap": 0.06913594507548343
+      },
+      "univariate_tuned": {
+        "rank": 4,
+        "validation_ap": 0.10463779389807705
+      }
+    },
+    {
+      "feature": "feature_21",
+      "shap_rank": 2.0,
+      "mean_abs_shap": 0.15540805720375928,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 1,
+        "validation_ap": 0.08696741194792725
+      },
+      "univariate_tuned": {
+        "rank": 2,
+        "validation_ap": 0.11619833953267991
+      }
+    },
+    {
+      "feature": "feature_43",
+      "shap_rank": 3.0,
+      "mean_abs_shap": 0.10962902665647568,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 4,
+        "validation_ap": 0.07910653657545882
+      },
+      "univariate_tuned": {
+        "rank": 5,
+        "validation_ap": 0.09563602408900564
+      }
+    },
+    {
+      "feature": "feature_20",
+      "shap_rank": 4.0,
+      "mean_abs_shap": 0.05084262865625413,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 31,
+        "validation_ap": 0.055829080976162605
+      },
+      "univariate_tuned": {
+        "rank": 50,
+        "validation_ap": 0.059605820713525555
+      }
+    },
+    {
+      "feature": "feature_26",
+      "shap_rank": 5.0,
+      "mean_abs_shap": 0.049365073571372,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 25,
+        "validation_ap": 0.058208693425764
+      },
+      "univariate_tuned": {
+        "rank": 27,
+        "validation_ap": 0.06827903939271539
+      }
+    },
+    {
+      "feature": "feature_10",
+      "shap_rank": 6.0,
+      "mean_abs_shap": 0.0321532002068195,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 43,
+        "validation_ap": 0.05101634628419058
+      },
+      "univariate_tuned": {
+        "rank": 51,
+        "validation_ap": 0.05947659252882131
+      }
+    },
+    {
+      "feature": "feature_46",
+      "shap_rank": 7.0,
+      "mean_abs_shap": 0.022196590890124032,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 12,
+        "validation_ap": 0.06581495370472766
+      },
+      "univariate_tuned": {
+        "rank": 28,
+        "validation_ap": 0.06742532388854522
+      }
+    },
+    {
+      "feature": "feature_16",
+      "shap_rank": 8.0,
+      "mean_abs_shap": 0.017921921979202483,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 33,
+        "validation_ap": 0.05442274571262931
+      },
+      "univariate_tuned": {
+        "rank": 41,
+        "validation_ap": 0.06213805809751384
+      }
+    },
+    {
+      "feature": "feature_58",
+      "shap_rank": 9.0,
+      "mean_abs_shap": 0.016834955859751744,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 24,
+        "validation_ap": 0.058568213529780686
+      },
+      "univariate_tuned": {
+        "rank": 21,
+        "validation_ap": 0.07148342838251096
+      }
+    },
+    {
+      "feature": "feature_41",
+      "shap_rank": 10.0,
+      "mean_abs_shap": 0.015609109459533033,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 14,
+        "validation_ap": 0.06258582217571405
+      },
+      "univariate_tuned": {
+        "rank": 13,
+        "validation_ap": 0.08008353142874776
+      }
+    },
+    {
+      "feature": "feature_14",
+      "shap_rank": 11.0,
+      "mean_abs_shap": 0.012824641118802722,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 3,
+        "validation_ap": 0.08106023175290543
+      },
+      "univariate_tuned": {
+        "rank": 3,
+        "validation_ap": 0.10908837236703049
+      }
+    },
+    {
+      "feature": "feature_36",
+      "shap_rank": 12.0,
+      "mean_abs_shap": 0.011920716801702431,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 17,
+        "validation_ap": 0.06129431676920188
+      },
+      "univariate_tuned": {
+        "rank": 10,
+        "validation_ap": 0.08551364530088613
+      }
+    },
+    {
+      "feature": "feature_57",
+      "shap_rank": 13.0,
+      "mean_abs_shap": 0.0109361050693529,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 41,
+        "validation_ap": 0.051149026810160404
+      },
+      "univariate_tuned": {
+        "rank": 17,
+        "validation_ap": 0.07438649078692205
+      }
+    },
+    {
+      "feature": "feature_06",
+      "shap_rank": 14.0,
+      "mean_abs_shap": 0.00759496401682298,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 32,
+        "validation_ap": 0.054552602271691834
+      },
+      "univariate_tuned": {
+        "rank": 15,
+        "validation_ap": 0.07651986499628667
+      }
+    },
+    {
+      "feature": "feature_05",
+      "shap_rank": 15.0,
+      "mean_abs_shap": 0.006827610520539747,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 34,
+        "validation_ap": 0.05438641945752832
+      },
+      "univariate_tuned": {
+        "rank": 54,
+        "validation_ap": 0.056775577249112946
+      }
+    },
+    {
+      "feature": "feature_02",
+      "shap_rank": 16.0,
+      "mean_abs_shap": 0.00670019931879231,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 29,
+        "validation_ap": 0.057185963083301254
+      },
+      "univariate_tuned": {
+        "rank": 23,
+        "validation_ap": 0.07116158351452469
+      }
+    },
+    {
+      "feature": "feature_03",
+      "shap_rank": 17.0,
+      "mean_abs_shap": 0.006198759689922446,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 51,
+        "validation_ap": 0.04955268286483353
+      },
+      "univariate_tuned": {
+        "rank": 37,
+        "validation_ap": 0.06381222706789147
+      }
+    },
+    {
+      "feature": "feature_40",
+      "shap_rank": 18.0,
+      "mean_abs_shap": 0.005348821736610475,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 50,
+        "validation_ap": 0.04999160337310384
+      },
+      "univariate_tuned": {
+        "rank": 52,
+        "validation_ap": 0.05783179164325844
+      }
+    },
+    {
+      "feature": "feature_50",
+      "shap_rank": 19.0,
+      "mean_abs_shap": 0.0010272732806922672,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 2,
+        "validation_ap": 0.08432804040143563
+      },
+      "univariate_tuned": {
+        "rank": 1,
+        "validation_ap": 0.1450318807424508
+      }
+    },
+    {
+      "feature": "feature_01",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 60,
+        "validation_ap": 0.044446874924110036
+      },
+      "univariate_tuned": {
+        "rank": 48,
+        "validation_ap": 0.06012170035045619
+      }
+    },
+    {
+      "feature": "feature_04",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 44,
+        "validation_ap": 0.0507850016638384
+      },
+      "univariate_tuned": {
+        "rank": 26,
+        "validation_ap": 0.06927320033199114
+      }
+    },
+    {
+      "feature": "feature_07",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 15,
+        "validation_ap": 0.0625231087880546
+      },
+      "univariate_tuned": {
+        "rank": 11,
+        "validation_ap": 0.08360952425055414
+      }
+    },
+    {
+      "feature": "feature_08",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 57,
+        "validation_ap": 0.0467077911862593
+      },
+      "univariate_tuned": {
+        "rank": 55,
+        "validation_ap": 0.056756963460815574
+      }
+    },
+    {
+      "feature": "feature_09",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 56,
+        "validation_ap": 0.04747148289813565
+      },
+      "univariate_tuned": {
+        "rank": 38,
+        "validation_ap": 0.06289363407856885
+      }
+    },
+    {
+      "feature": "feature_11",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 58,
+        "validation_ap": 0.04627154238817295
+      },
+      "univariate_tuned": {
+        "rank": 22,
+        "validation_ap": 0.07122787274600144
+      }
+    },
+    {
+      "feature": "feature_12",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 22,
+        "validation_ap": 0.05895357044059025
+      },
+      "univariate_tuned": {
+        "rank": 19,
+        "validation_ap": 0.07225393883225209
+      }
+    },
+    {
+      "feature": "feature_13",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 9,
+        "validation_ap": 0.06702518435566529
+      },
+      "univariate_tuned": {
+        "rank": 31,
+        "validation_ap": 0.06702518435566529
+      }
+    },
+    {
+      "feature": "feature_15",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 55,
+        "validation_ap": 0.04759385482861325
+      },
+      "univariate_tuned": {
+        "rank": 45,
+        "validation_ap": 0.06088853644744217
+      }
+    },
+    {
+      "feature": "feature_17",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 30,
+        "validation_ap": 0.05601235058176529
+      },
+      "univariate_tuned": {
+        "rank": 32,
+        "validation_ap": 0.06683262443805515
+      }
+    },
+    {
+      "feature": "feature_18",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 28,
+        "validation_ap": 0.057272798942099516
+      },
+      "univariate_tuned": {
+        "rank": 39,
+        "validation_ap": 0.06231775286032314
+      }
+    },
+    {
+      "feature": "feature_19",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 39,
+        "validation_ap": 0.051662566215525826
+      },
+      "univariate_tuned": {
+        "rank": 30,
+        "validation_ap": 0.06706527596636269
+      }
+    },
+    {
+      "feature": "feature_22",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 18,
+        "validation_ap": 0.06057909081661354
+      },
+      "univariate_tuned": {
+        "rank": 34,
+        "validation_ap": 0.06532237217831592
+      }
+    },
+    {
+      "feature": "feature_23",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 38,
+        "validation_ap": 0.05264603912943814
+      },
+      "univariate_tuned": {
+        "rank": 43,
+        "validation_ap": 0.06152435974900875
+      }
+    },
+    {
+      "feature": "feature_24",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 35,
+        "validation_ap": 0.0538348764695428
+      },
+      "univariate_tuned": {
+        "rank": 53,
+        "validation_ap": 0.05703431401937847
+      }
+    },
+    {
+      "feature": "feature_25",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 36,
+        "validation_ap": 0.05351200811011306
+      },
+      "univariate_tuned": {
+        "rank": 14,
+        "validation_ap": 0.07801225926087081
+      }
+    },
+    {
+      "feature": "feature_27",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 13,
+        "validation_ap": 0.06301774321602399
+      },
+      "univariate_tuned": {
+        "rank": 33,
+        "validation_ap": 0.06678293146877196
+      }
+    },
+    {
+      "feature": "feature_28",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 49,
+        "validation_ap": 0.05015746989435976
+      },
+      "univariate_tuned": {
+        "rank": 35,
+        "validation_ap": 0.06438520275770376
+      }
+    },
+    {
+      "feature": "feature_29",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": true,
+      "univariate_fixed": {
+        "rank": 45,
+        "validation_ap": 0.05077423895256534
+      },
+      "univariate_tuned": {
+        "rank": 46,
+        "validation_ap": 0.06053886565226119
+      }
+    },
+    {
+      "feature": "feature_30",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 5,
+        "validation_ap": 0.07056715353191229
+      },
+      "univariate_tuned": {
+        "rank": 6,
+        "validation_ap": 0.09269851953537002
+      }
+    },
+    {
+      "feature": "feature_31",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 48,
+        "validation_ap": 0.050240356788558975
+      },
+      "univariate_tuned": {
+        "rank": 57,
+        "validation_ap": 0.05521416154069597
+      }
+    },
+    {
+      "feature": "feature_32",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 53,
+        "validation_ap": 0.048516344160259996
+      },
+      "univariate_tuned": {
+        "rank": 42,
+        "validation_ap": 0.06180456596403798
+      }
+    },
+    {
+      "feature": "feature_33",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 8,
+        "validation_ap": 0.06856630756944429
+      },
+      "univariate_tuned": {
+        "rank": 24,
+        "validation_ap": 0.07028945674096991
+      }
+    },
+    {
+      "feature": "feature_34",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 47,
+        "validation_ap": 0.05051290173564316
+      },
+      "univariate_tuned": {
+        "rank": 29,
+        "validation_ap": 0.06718000939996865
+      }
+    },
+    {
+      "feature": "feature_35",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 54,
+        "validation_ap": 0.047941000990323904
+      },
+      "univariate_tuned": {
+        "rank": 60,
+        "validation_ap": 0.053500085522139335
+      }
+    },
+    {
+      "feature": "feature_37",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 42,
+        "validation_ap": 0.05109297677086225
+      },
+      "univariate_tuned": {
+        "rank": 44,
+        "validation_ap": 0.061431125153183115
+      }
+    },
+    {
+      "feature": "feature_38",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 19,
+        "validation_ap": 0.059862408889960014
+      },
+      "univariate_tuned": {
+        "rank": 36,
+        "validation_ap": 0.0640980127454435
+      }
+    },
+    {
+      "feature": "feature_39",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 59,
+        "validation_ap": 0.04470873598191872
+      },
+      "univariate_tuned": {
+        "rank": 59,
+        "validation_ap": 0.054475743512731364
+      }
+    },
+    {
+      "feature": "feature_42",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 37,
+        "validation_ap": 0.053209736162471
+      },
+      "univariate_tuned": {
+        "rank": 58,
+        "validation_ap": 0.054881040438678405
+      }
+    },
+    {
+      "feature": "feature_44",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 26,
+        "validation_ap": 0.05809748853565649
+      },
+      "univariate_tuned": {
+        "rank": 47,
+        "validation_ap": 0.06048355340152318
+      }
+    },
+    {
+      "feature": "feature_45",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 20,
+        "validation_ap": 0.05923441562244097
+      },
+      "univariate_tuned": {
+        "rank": 16,
+        "validation_ap": 0.07624331568724431
+      }
+    },
+    {
+      "feature": "feature_48",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 23,
+        "validation_ap": 0.0587192494647836
+      },
+      "univariate_tuned": {
+        "rank": 49,
+        "validation_ap": 0.059865674571591025
+      }
+    },
+    {
+      "feature": "feature_49",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 6,
+        "validation_ap": 0.06947335754739205
+      },
+      "univariate_tuned": {
+        "rank": 9,
+        "validation_ap": 0.08651146789241346
+      }
+    },
+    {
+      "feature": "feature_51",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 16,
+        "validation_ap": 0.06244527437787725
+      },
+      "univariate_tuned": {
+        "rank": 7,
+        "validation_ap": 0.09133928298703006
+      }
+    },
+    {
+      "feature": "feature_52",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 11,
+        "validation_ap": 0.06582009922110807
+      },
+      "univariate_tuned": {
+        "rank": 8,
+        "validation_ap": 0.09020972737032858
+      }
+    },
+    {
+      "feature": "feature_53",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 52,
+        "validation_ap": 0.04884066411248397
+      },
+      "univariate_tuned": {
+        "rank": 18,
+        "validation_ap": 0.07246531195176578
+      }
+    },
+    {
+      "feature": "feature_54",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 40,
+        "validation_ap": 0.05120638739092412
+      },
+      "univariate_tuned": {
+        "rank": 25,
+        "validation_ap": 0.06930571428571429
+      }
+    },
+    {
+      "feature": "feature_55",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 46,
+        "validation_ap": 0.05069818065231392
+      },
+      "univariate_tuned": {
+        "rank": 56,
+        "validation_ap": 0.05673735289016734
+      }
+    },
+    {
+      "feature": "feature_56",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 27,
+        "validation_ap": 0.05782892962044437
+      },
+      "univariate_tuned": {
+        "rank": 12,
+        "validation_ap": 0.080542286886549
+      }
+    },
+    {
+      "feature": "feature_59",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 21,
+        "validation_ap": 0.058961335371324336
+      },
+      "univariate_tuned": {
+        "rank": 40,
+        "validation_ap": 0.06214991102032312
+      }
+    },
+    {
+      "feature": "feature_60",
+      "shap_rank": 40.0,
+      "mean_abs_shap": 0.0,
+      "used_in_tree": false,
+      "univariate_fixed": {
+        "rank": 10,
+        "validation_ap": 0.06600523540492227
+      },
+      "univariate_tuned": {
+        "rank": 20,
+        "validation_ap": 0.07148738865670609
+      }
+    }
+  ]
+}

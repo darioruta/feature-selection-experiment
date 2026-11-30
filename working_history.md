@@ -39,3 +39,12 @@ Rerun from the project root with `conda run -n feature-selection python -B -m fe
 5. Verified all 180 reported models and that the original results reproduce byte for byte.
 
 Run the tuning follow-up with `conda run -n feature-selection python -B -m feature_ranking_1 --tuned`.
+
+## 2026-11-30 · Phase 3.2
+
+1. Reused the full Phase 2 tree and validation split. Checked that class-1 SHAP contributions reconstruct the tree's class-1 probability.
+2. Ranked 60 features by mean absolute SHAP. Saved the top-15 bar and beeswarm plots, one validation example waterfall, and a rank comparison plot.
+3. Compared both Phase 3.1 rankings by Spearman correlation and top-k overlap. Each shared 3 of its top 10 features with SHAP. The correlations were 0.303 (fixed) and 0.275 (tuned).
+4. Verified the scores, average ranks for ties, and waterfall prediction. Saved the full comparison to `results/feature_ranking_shap.json`.
+
+Run from the project root with `conda run -n feature-selection python -B -m feature_ranking_shap`.
