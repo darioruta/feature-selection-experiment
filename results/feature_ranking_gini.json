@@ -1,0 +1,746 @@
+{
+  "tree_parameters": {
+    "criterion": "gini",
+    "max_depth": null,
+    "min_samples_leaf": 25,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "importance_method": "Normalized weighted Gini impurity decrease on the Phase 2 training tree",
+  "rank_ties": "average",
+  "zero_tolerance_for_ranking": 1e-12,
+  "features_with_nonzero_importance": 19,
+  "top_5_importance_share": 0.7850339010053463,
+  "spearman_rank_correlations": {
+    "gini": {
+      "gini": 1.0,
+      "shap": 0.9971440228478172,
+      "univariate_fixed": 0.2886154550702786,
+      "univariate_tuned": 0.2694238067513263
+    },
+    "shap": {
+      "gini": 0.9971440228478172,
+      "shap": 1.0,
+      "univariate_fixed": 0.3026219913872683,
+      "univariate_tuned": 0.27460891875328886
+    },
+    "univariate_fixed": {
+      "gini": 0.2886154550702786,
+      "shap": 0.3026219913872683,
+      "univariate_fixed": 1.0,
+      "univariate_tuned": 0.6702973048068908
+    },
+    "univariate_tuned": {
+      "gini": 0.2694238067513263,
+      "shap": 0.27460891875328886,
+      "univariate_fixed": 0.6702973048068908,
+      "univariate_tuned": 1.0
+    }
+  },
+  "gini_top_k_overlap": {
+    "shap": {
+      "5": {
+        "overlap_count": 5,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43",
+          "feature_20",
+          "feature_26"
+        ]
+      },
+      "10": {
+        "overlap_count": 8,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43",
+          "feature_20",
+          "feature_26",
+          "feature_10",
+          "feature_16",
+          "feature_58"
+        ]
+      },
+      "15": {
+        "overlap_count": 14,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43",
+          "feature_20",
+          "feature_26",
+          "feature_10",
+          "feature_16",
+          "feature_36",
+          "feature_58",
+          "feature_57",
+          "feature_41",
+          "feature_46",
+          "feature_14",
+          "feature_05"
+        ]
+      }
+    },
+    "univariate_fixed": {
+      "5": {
+        "overlap_count": 2,
+        "shared_features": [
+          "feature_21",
+          "feature_43"
+        ]
+      },
+      "10": {
+        "overlap_count": 3,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43"
+        ]
+      },
+      "15": {
+        "overlap_count": 6,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43",
+          "feature_41",
+          "feature_46",
+          "feature_14"
+        ]
+      }
+    },
+    "univariate_tuned": {
+      "5": {
+        "overlap_count": 3,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43"
+        ]
+      },
+      "10": {
+        "overlap_count": 4,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43",
+          "feature_36"
+        ]
+      },
+      "15": {
+        "overlap_count": 6,
+        "shared_features": [
+          "feature_47",
+          "feature_21",
+          "feature_43",
+          "feature_36",
+          "feature_41",
+          "feature_14"
+        ]
+      }
+    }
+  },
+  "gini_ranking": [
+    {
+      "feature": "feature_47",
+      "gini_importance": 0.22072392758813153,
+      "ranks": {
+        "gini": 1.0,
+        "shap": 1.0,
+        "univariate_fixed": 7.0,
+        "univariate_tuned": 4.0
+      }
+    },
+    {
+      "feature": "feature_21",
+      "gini_importance": 0.18846346418525137,
+      "ranks": {
+        "gini": 2.0,
+        "shap": 2.0,
+        "univariate_fixed": 1.0,
+        "univariate_tuned": 2.0
+      }
+    },
+    {
+      "feature": "feature_43",
+      "gini_importance": 0.16273849331820286,
+      "ranks": {
+        "gini": 3.0,
+        "shap": 3.0,
+        "univariate_fixed": 4.0,
+        "univariate_tuned": 5.0
+      }
+    },
+    {
+      "feature": "feature_20",
+      "gini_importance": 0.12643497270567422,
+      "ranks": {
+        "gini": 4.0,
+        "shap": 4.0,
+        "univariate_fixed": 31.0,
+        "univariate_tuned": 50.0
+      }
+    },
+    {
+      "feature": "feature_26",
+      "gini_importance": 0.08667304320808633,
+      "ranks": {
+        "gini": 5.0,
+        "shap": 5.0,
+        "univariate_fixed": 25.0,
+        "univariate_tuned": 27.0
+      }
+    },
+    {
+      "feature": "feature_10",
+      "gini_importance": 0.04846342344987401,
+      "ranks": {
+        "gini": 6.0,
+        "shap": 6.0,
+        "univariate_fixed": 43.0,
+        "univariate_tuned": 51.0
+      }
+    },
+    {
+      "feature": "feature_16",
+      "gini_importance": 0.028552003401384855,
+      "ranks": {
+        "gini": 7.0,
+        "shap": 8.0,
+        "univariate_fixed": 33.0,
+        "univariate_tuned": 41.0
+      }
+    },
+    {
+      "feature": "feature_36",
+      "gini_importance": 0.023749109073367705,
+      "ranks": {
+        "gini": 8.0,
+        "shap": 12.0,
+        "univariate_fixed": 17.0,
+        "univariate_tuned": 10.0
+      }
+    },
+    {
+      "feature": "feature_58",
+      "gini_importance": 0.023631604290098397,
+      "ranks": {
+        "gini": 9.0,
+        "shap": 9.0,
+        "univariate_fixed": 24.0,
+        "univariate_tuned": 21.0
+      }
+    },
+    {
+      "feature": "feature_57",
+      "gini_importance": 0.017033571243147486,
+      "ranks": {
+        "gini": 10.0,
+        "shap": 13.0,
+        "univariate_fixed": 41.0,
+        "univariate_tuned": 17.0
+      }
+    },
+    {
+      "feature": "feature_41",
+      "gini_importance": 0.01570159479818358,
+      "ranks": {
+        "gini": 11.0,
+        "shap": 10.0,
+        "univariate_fixed": 14.0,
+        "univariate_tuned": 13.0
+      }
+    },
+    {
+      "feature": "feature_46",
+      "gini_importance": 0.01566149431848738,
+      "ranks": {
+        "gini": 12.0,
+        "shap": 7.0,
+        "univariate_fixed": 12.0,
+        "univariate_tuned": 28.0
+      }
+    },
+    {
+      "feature": "feature_14",
+      "gini_importance": 0.010300792018208214,
+      "ranks": {
+        "gini": 13.0,
+        "shap": 11.0,
+        "univariate_fixed": 3.0,
+        "univariate_tuned": 3.0
+      }
+    },
+    {
+      "feature": "feature_05",
+      "gini_importance": 0.007179704670848266,
+      "ranks": {
+        "gini": 14.0,
+        "shap": 15.0,
+        "univariate_fixed": 34.0,
+        "univariate_tuned": 54.0
+      }
+    },
+    {
+      "feature": "feature_03",
+      "gini_importance": 0.007119473592085994,
+      "ranks": {
+        "gini": 15.0,
+        "shap": 17.0,
+        "univariate_fixed": 51.0,
+        "univariate_tuned": 37.0
+      }
+    },
+    {
+      "feature": "feature_06",
+      "gini_importance": 0.006879406292969275,
+      "ranks": {
+        "gini": 16.0,
+        "shap": 14.0,
+        "univariate_fixed": 32.0,
+        "univariate_tuned": 15.0
+      }
+    },
+    {
+      "feature": "feature_40",
+      "gini_importance": 0.006551571810529075,
+      "ranks": {
+        "gini": 17.0,
+        "shap": 18.0,
+        "univariate_fixed": 50.0,
+        "univariate_tuned": 52.0
+      }
+    },
+    {
+      "feature": "feature_02",
+      "gini_importance": 0.004077831112894133,
+      "ranks": {
+        "gini": 18.0,
+        "shap": 16.0,
+        "univariate_fixed": 29.0,
+        "univariate_tuned": 23.0
+      }
+    },
+    {
+      "feature": "feature_50",
+      "gini_importance": 6.451892257460957e-05,
+      "ranks": {
+        "gini": 19.0,
+        "shap": 19.0,
+        "univariate_fixed": 2.0,
+        "univariate_tuned": 1.0
+      }
+    },
+    {
+      "feature": "feature_01",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 60.0,
+        "univariate_tuned": 48.0
+      }
+    },
+    {
+      "feature": "feature_04",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 44.0,
+        "univariate_tuned": 26.0
+      }
+    },
+    {
+      "feature": "feature_07",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 15.0,
+        "univariate_tuned": 11.0
+      }
+    },
+    {
+      "feature": "feature_08",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 57.0,
+        "univariate_tuned": 55.0
+      }
+    },
+    {
+      "feature": "feature_09",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 56.0,
+        "univariate_tuned": 38.0
+      }
+    },
+    {
+      "feature": "feature_11",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 58.0,
+        "univariate_tuned": 22.0
+      }
+    },
+    {
+      "feature": "feature_12",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 22.0,
+        "univariate_tuned": 19.0
+      }
+    },
+    {
+      "feature": "feature_13",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 9.0,
+        "univariate_tuned": 31.0
+      }
+    },
+    {
+      "feature": "feature_15",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 55.0,
+        "univariate_tuned": 45.0
+      }
+    },
+    {
+      "feature": "feature_17",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 30.0,
+        "univariate_tuned": 32.0
+      }
+    },
+    {
+      "feature": "feature_18",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 28.0,
+        "univariate_tuned": 39.0
+      }
+    },
+    {
+      "feature": "feature_19",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 39.0,
+        "univariate_tuned": 30.0
+      }
+    },
+    {
+      "feature": "feature_22",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 18.0,
+        "univariate_tuned": 34.0
+      }
+    },
+    {
+      "feature": "feature_23",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 38.0,
+        "univariate_tuned": 43.0
+      }
+    },
+    {
+      "feature": "feature_24",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 35.0,
+        "univariate_tuned": 53.0
+      }
+    },
+    {
+      "feature": "feature_25",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 36.0,
+        "univariate_tuned": 14.0
+      }
+    },
+    {
+      "feature": "feature_27",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 13.0,
+        "univariate_tuned": 33.0
+      }
+    },
+    {
+      "feature": "feature_28",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 49.0,
+        "univariate_tuned": 35.0
+      }
+    },
+    {
+      "feature": "feature_29",
+      "gini_importance": 6.778785055938354e-16,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 45.0,
+        "univariate_tuned": 46.0
+      }
+    },
+    {
+      "feature": "feature_30",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 5.0,
+        "univariate_tuned": 6.0
+      }
+    },
+    {
+      "feature": "feature_31",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 48.0,
+        "univariate_tuned": 57.0
+      }
+    },
+    {
+      "feature": "feature_32",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 53.0,
+        "univariate_tuned": 42.0
+      }
+    },
+    {
+      "feature": "feature_33",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 8.0,
+        "univariate_tuned": 24.0
+      }
+    },
+    {
+      "feature": "feature_34",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 47.0,
+        "univariate_tuned": 29.0
+      }
+    },
+    {
+      "feature": "feature_35",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 54.0,
+        "univariate_tuned": 60.0
+      }
+    },
+    {
+      "feature": "feature_37",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 42.0,
+        "univariate_tuned": 44.0
+      }
+    },
+    {
+      "feature": "feature_38",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 19.0,
+        "univariate_tuned": 36.0
+      }
+    },
+    {
+      "feature": "feature_39",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 59.0,
+        "univariate_tuned": 59.0
+      }
+    },
+    {
+      "feature": "feature_42",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 37.0,
+        "univariate_tuned": 58.0
+      }
+    },
+    {
+      "feature": "feature_44",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 26.0,
+        "univariate_tuned": 47.0
+      }
+    },
+    {
+      "feature": "feature_45",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 20.0,
+        "univariate_tuned": 16.0
+      }
+    },
+    {
+      "feature": "feature_48",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 23.0,
+        "univariate_tuned": 49.0
+      }
+    },
+    {
+      "feature": "feature_49",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 6.0,
+        "univariate_tuned": 9.0
+      }
+    },
+    {
+      "feature": "feature_51",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 16.0,
+        "univariate_tuned": 7.0
+      }
+    },
+    {
+      "feature": "feature_52",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 11.0,
+        "univariate_tuned": 8.0
+      }
+    },
+    {
+      "feature": "feature_53",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 52.0,
+        "univariate_tuned": 18.0
+      }
+    },
+    {
+      "feature": "feature_54",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 40.0,
+        "univariate_tuned": 25.0
+      }
+    },
+    {
+      "feature": "feature_55",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 46.0,
+        "univariate_tuned": 56.0
+      }
+    },
+    {
+      "feature": "feature_56",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 27.0,
+        "univariate_tuned": 12.0
+      }
+    },
+    {
+      "feature": "feature_59",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 21.0,
+        "univariate_tuned": 40.0
+      }
+    },
+    {
+      "feature": "feature_60",
+      "gini_importance": 0.0,
+      "ranks": {
+        "gini": 40.0,
+        "shap": 40.0,
+        "univariate_fixed": 10.0,
+        "univariate_tuned": 20.0
+      }
+    }
+  ]
+}

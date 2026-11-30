@@ -48,3 +48,12 @@ Run the tuning follow-up with `conda run -n feature-selection python -B -m featu
 4. Verified the scores, average ranks for ties, and waterfall prediction. Saved the full comparison to `results/feature_ranking_shap.json`.
 
 Run from the project root with `conda run -n feature-selection python -B -m feature_ranking_shap`.
+
+## 2026-11-30 · Phase 4
+
+1. Committed Phase 3.2 as `2dcd569`, then refit the optimal Phase 2 tree on the original training split to extract its embedded Gini importance.
+2. Saved all 60 importances and average ranks to `results/feature_ranking_gini.json`. Preserved raw scores and treated values within `1e-12` of zero as zero for ranking and plotting.
+3. Found 19 features with measurable importance. The top five explain 78.5% of weighted impurity reduction. Gini and SHAP share 8 top-10 features.
+4. Verified the Phase 2 metrics, reconstructed the weighted impurity reductions, and checked the comparison heatmap and ranking plot.
+
+Run from the project root with `conda run -n feature-selection python -B -m feature_ranking_gini`.
