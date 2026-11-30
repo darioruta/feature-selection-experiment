@@ -20,3 +20,12 @@ Regenerate from the project root with `conda run -n feature-selection python -B 
 6. Moved the dataset generator to `data/` and updated the model import and regeneration command. Verified that the regenerated CSV and decision tree metrics match the existing files.
 
 Rerun from the project root with `conda run -n feature-selection python -B -m decision_tree`.
+
+## 2026-11-30 · Phase 3.1
+
+1. Reused the Phase 2 split and winning Gini tree settings for single-feature ranking and top-k evaluation.
+2. Implemented validation AP ranking for all 60 features and a cumulative sweep from 1 to 60 features. Recorded train, validation, and test AP for each fit.
+3. Saved results to `results/feature_ranking_1.json` and two `univariate_*.png` plots. The best validation subset had 21 features (validation AP 0.5926, test AP 0.4439).
+4. Verified all 120 fits, the plots, and the exact match between the 60-feature scores and Phase 2.
+
+Rerun from the project root with `conda run -n feature-selection python -B -m feature_ranking_1`.

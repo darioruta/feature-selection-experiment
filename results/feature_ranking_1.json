@@ -1,0 +1,2926 @@
+{
+  "tree_parameters": {
+    "criterion": "gini",
+    "max_depth": null,
+    "min_samples_leaf": 25,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "selection_split": "validation",
+  "validation_ap_baseline": 0.05,
+  "single_feature_ranking": [
+    {
+      "feature": "feature_21",
+      "average_precision": {
+        "train": 0.1902788909904122,
+        "validation": 0.08696741194792725,
+        "test": 0.06038255286560408
+      }
+    },
+    {
+      "feature": "feature_50",
+      "average_precision": {
+        "train": 0.21145851008818328,
+        "validation": 0.08432804040143563,
+        "test": 0.07362890926551452
+      }
+    },
+    {
+      "feature": "feature_14",
+      "average_precision": {
+        "train": 0.18456982798403293,
+        "validation": 0.08106023175290543,
+        "test": 0.05826860526862933
+      }
+    },
+    {
+      "feature": "feature_43",
+      "average_precision": {
+        "train": 0.17631817100920008,
+        "validation": 0.07910653657545882,
+        "test": 0.08836409638806253
+      }
+    },
+    {
+      "feature": "feature_30",
+      "average_precision": {
+        "train": 0.14860312306566237,
+        "validation": 0.07056715353191229,
+        "test": 0.05042499600061663
+      }
+    },
+    {
+      "feature": "feature_49",
+      "average_precision": {
+        "train": 0.15139132543422398,
+        "validation": 0.06947335754739205,
+        "test": 0.04818748670309154
+      }
+    },
+    {
+      "feature": "feature_47",
+      "average_precision": {
+        "train": 0.1648429677597638,
+        "validation": 0.06913594507548343,
+        "test": 0.09860047184765587
+      }
+    },
+    {
+      "feature": "feature_33",
+      "average_precision": {
+        "train": 0.1485322003664184,
+        "validation": 0.06856630756944429,
+        "test": 0.04832765937642782
+      }
+    },
+    {
+      "feature": "feature_13",
+      "average_precision": {
+        "train": 0.14768147583668548,
+        "validation": 0.06702518435566529,
+        "test": 0.056257641384962344
+      }
+    },
+    {
+      "feature": "feature_60",
+      "average_precision": {
+        "train": 0.14237221896151903,
+        "validation": 0.06600523540492227,
+        "test": 0.0630492462660151
+      }
+    },
+    {
+      "feature": "feature_52",
+      "average_precision": {
+        "train": 0.1407406714681896,
+        "validation": 0.06582009922110807,
+        "test": 0.04530146034223504
+      }
+    },
+    {
+      "feature": "feature_46",
+      "average_precision": {
+        "train": 0.16360984692600386,
+        "validation": 0.06581495370472766,
+        "test": 0.05105237132945262
+      }
+    },
+    {
+      "feature": "feature_27",
+      "average_precision": {
+        "train": 0.16197881600609304,
+        "validation": 0.06301774321602399,
+        "test": 0.05475988370628131
+      }
+    },
+    {
+      "feature": "feature_41",
+      "average_precision": {
+        "train": 0.18064844956389836,
+        "validation": 0.06258582217571405,
+        "test": 0.06364970935678516
+      }
+    },
+    {
+      "feature": "feature_07",
+      "average_precision": {
+        "train": 0.14118403595001205,
+        "validation": 0.0625231087880546,
+        "test": 0.049098643353228104
+      }
+    },
+    {
+      "feature": "feature_51",
+      "average_precision": {
+        "train": 0.14610661853897827,
+        "validation": 0.06244527437787725,
+        "test": 0.05546098927803825
+      }
+    },
+    {
+      "feature": "feature_36",
+      "average_precision": {
+        "train": 0.14645519155852002,
+        "validation": 0.06129431676920188,
+        "test": 0.05543153805630909
+      }
+    },
+    {
+      "feature": "feature_22",
+      "average_precision": {
+        "train": 0.14301132581804246,
+        "validation": 0.06057909081661354,
+        "test": 0.04538008205367468
+      }
+    },
+    {
+      "feature": "feature_38",
+      "average_precision": {
+        "train": 0.14136878717272702,
+        "validation": 0.059862408889960014,
+        "test": 0.04659982650602129
+      }
+    },
+    {
+      "feature": "feature_45",
+      "average_precision": {
+        "train": 0.14385041935013998,
+        "validation": 0.05923441562244097,
+        "test": 0.04997201450267439
+      }
+    },
+    {
+      "feature": "feature_59",
+      "average_precision": {
+        "train": 0.13677615818865346,
+        "validation": 0.058961335371324336,
+        "test": 0.049430725066846946
+      }
+    },
+    {
+      "feature": "feature_12",
+      "average_precision": {
+        "train": 0.1367976325699921,
+        "validation": 0.05895357044059025,
+        "test": 0.07101371625664024
+      }
+    },
+    {
+      "feature": "feature_48",
+      "average_precision": {
+        "train": 0.15521623830509204,
+        "validation": 0.0587192494647836,
+        "test": 0.04923898636409075
+      }
+    },
+    {
+      "feature": "feature_58",
+      "average_precision": {
+        "train": 0.14663946461784605,
+        "validation": 0.058568213529780686,
+        "test": 0.048535790893069516
+      }
+    },
+    {
+      "feature": "feature_26",
+      "average_precision": {
+        "train": 0.16518997140182584,
+        "validation": 0.058208693425764,
+        "test": 0.04728222557945117
+      }
+    },
+    {
+      "feature": "feature_44",
+      "average_precision": {
+        "train": 0.14204646627314826,
+        "validation": 0.05809748853565649,
+        "test": 0.050606083968155136
+      }
+    },
+    {
+      "feature": "feature_56",
+      "average_precision": {
+        "train": 0.15002217087535616,
+        "validation": 0.05782892962044437,
+        "test": 0.05093332562623151
+      }
+    },
+    {
+      "feature": "feature_18",
+      "average_precision": {
+        "train": 0.15486151619248142,
+        "validation": 0.057272798942099516,
+        "test": 0.04416723045208633
+      }
+    },
+    {
+      "feature": "feature_02",
+      "average_precision": {
+        "train": 0.1400705762442979,
+        "validation": 0.057185963083301254,
+        "test": 0.05587688059096433
+      }
+    },
+    {
+      "feature": "feature_17",
+      "average_precision": {
+        "train": 0.15299565907630353,
+        "validation": 0.05601235058176529,
+        "test": 0.07135567147268604
+      }
+    },
+    {
+      "feature": "feature_20",
+      "average_precision": {
+        "train": 0.1652090211823643,
+        "validation": 0.055829080976162605,
+        "test": 0.05177091894380008
+      }
+    },
+    {
+      "feature": "feature_06",
+      "average_precision": {
+        "train": 0.17044122392155708,
+        "validation": 0.054552602271691834,
+        "test": 0.04727614417849884
+      }
+    },
+    {
+      "feature": "feature_16",
+      "average_precision": {
+        "train": 0.14480821040360087,
+        "validation": 0.05442274571262931,
+        "test": 0.056130108222786156
+      }
+    },
+    {
+      "feature": "feature_05",
+      "average_precision": {
+        "train": 0.1461121140896301,
+        "validation": 0.05438641945752832,
+        "test": 0.051436035795394595
+      }
+    },
+    {
+      "feature": "feature_24",
+      "average_precision": {
+        "train": 0.14216065904247352,
+        "validation": 0.0538348764695428,
+        "test": 0.0539746400950876
+      }
+    },
+    {
+      "feature": "feature_25",
+      "average_precision": {
+        "train": 0.15222133152582507,
+        "validation": 0.05351200811011306,
+        "test": 0.0769109707821629
+      }
+    },
+    {
+      "feature": "feature_42",
+      "average_precision": {
+        "train": 0.13586713117413135,
+        "validation": 0.053209736162471,
+        "test": 0.04913407871886746
+      }
+    },
+    {
+      "feature": "feature_23",
+      "average_precision": {
+        "train": 0.1460038844461331,
+        "validation": 0.05264603912943814,
+        "test": 0.05639214439082492
+      }
+    },
+    {
+      "feature": "feature_19",
+      "average_precision": {
+        "train": 0.13831741663917763,
+        "validation": 0.051662566215525826,
+        "test": 0.06230440950302971
+      }
+    },
+    {
+      "feature": "feature_54",
+      "average_precision": {
+        "train": 0.15832932875563596,
+        "validation": 0.05120638739092412,
+        "test": 0.05391104215056857
+      }
+    },
+    {
+      "feature": "feature_57",
+      "average_precision": {
+        "train": 0.13908988431954092,
+        "validation": 0.051149026810160404,
+        "test": 0.05501619268506243
+      }
+    },
+    {
+      "feature": "feature_37",
+      "average_precision": {
+        "train": 0.13422869405698457,
+        "validation": 0.05109297677086225,
+        "test": 0.04930766168449511
+      }
+    },
+    {
+      "feature": "feature_10",
+      "average_precision": {
+        "train": 0.14966651216589189,
+        "validation": 0.05101634628419058,
+        "test": 0.05456706006659834
+      }
+    },
+    {
+      "feature": "feature_04",
+      "average_precision": {
+        "train": 0.1523758480781981,
+        "validation": 0.0507850016638384,
+        "test": 0.047065126920951286
+      }
+    },
+    {
+      "feature": "feature_29",
+      "average_precision": {
+        "train": 0.15654020022535345,
+        "validation": 0.05077423895256534,
+        "test": 0.04316496166616469
+      }
+    },
+    {
+      "feature": "feature_55",
+      "average_precision": {
+        "train": 0.14028520988203502,
+        "validation": 0.05069818065231392,
+        "test": 0.05257985114824584
+      }
+    },
+    {
+      "feature": "feature_34",
+      "average_precision": {
+        "train": 0.1497666839479349,
+        "validation": 0.05051290173564316,
+        "test": 0.05641156116159108
+      }
+    },
+    {
+      "feature": "feature_31",
+      "average_precision": {
+        "train": 0.13487417388827963,
+        "validation": 0.050240356788558975,
+        "test": 0.05164473440694059
+      }
+    },
+    {
+      "feature": "feature_28",
+      "average_precision": {
+        "train": 0.1586576272493138,
+        "validation": 0.05015746989435976,
+        "test": 0.05536177767333388
+      }
+    },
+    {
+      "feature": "feature_40",
+      "average_precision": {
+        "train": 0.13402342408883852,
+        "validation": 0.04999160337310384,
+        "test": 0.05374029686776987
+      }
+    },
+    {
+      "feature": "feature_03",
+      "average_precision": {
+        "train": 0.1399212108895308,
+        "validation": 0.04955268286483353,
+        "test": 0.058203111221057306
+      }
+    },
+    {
+      "feature": "feature_53",
+      "average_precision": {
+        "train": 0.14687659178425191,
+        "validation": 0.04884066411248397,
+        "test": 0.05673571421501557
+      }
+    },
+    {
+      "feature": "feature_32",
+      "average_precision": {
+        "train": 0.15887995579586983,
+        "validation": 0.048516344160259996,
+        "test": 0.04682969013934981
+      }
+    },
+    {
+      "feature": "feature_35",
+      "average_precision": {
+        "train": 0.15718872276992366,
+        "validation": 0.047941000990323904,
+        "test": 0.04515221799802073
+      }
+    },
+    {
+      "feature": "feature_15",
+      "average_precision": {
+        "train": 0.15498860558641345,
+        "validation": 0.04759385482861325,
+        "test": 0.04280832144507126
+      }
+    },
+    {
+      "feature": "feature_09",
+      "average_precision": {
+        "train": 0.13237925870272016,
+        "validation": 0.04747148289813565,
+        "test": 0.05187449185431587
+      }
+    },
+    {
+      "feature": "feature_08",
+      "average_precision": {
+        "train": 0.14187333907824257,
+        "validation": 0.0467077911862593,
+        "test": 0.04691443819413403
+      }
+    },
+    {
+      "feature": "feature_11",
+      "average_precision": {
+        "train": 0.13777866287996984,
+        "validation": 0.04627154238817295,
+        "test": 0.052931083263842583
+      }
+    },
+    {
+      "feature": "feature_39",
+      "average_precision": {
+        "train": 0.13715081975907734,
+        "validation": 0.04470873598191872,
+        "test": 0.04809035544477336
+      }
+    },
+    {
+      "feature": "feature_01",
+      "average_precision": {
+        "train": 0.16011837066180123,
+        "validation": 0.044446874924110036,
+        "test": 0.058199221594666777
+      }
+    }
+  ],
+  "top_k_results": [
+    {
+      "k": 1,
+      "features": [
+        "feature_21"
+      ],
+      "average_precision": {
+        "train": 0.1902788909904122,
+        "validation": 0.08696741194792725,
+        "test": 0.06038255286560408
+      }
+    },
+    {
+      "k": 2,
+      "features": [
+        "feature_21",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.288122732189919,
+        "validation": 0.14184708113658165,
+        "test": 0.07896968927156629
+      }
+    },
+    {
+      "k": 3,
+      "features": [
+        "feature_14",
+        "feature_21",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.40222787457416154,
+        "validation": 0.2172359029282071,
+        "test": 0.2298101967151926
+      }
+    },
+    {
+      "k": 4,
+      "features": [
+        "feature_14",
+        "feature_21",
+        "feature_43",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.504634542820185,
+        "validation": 0.38026253873946475,
+        "test": 0.3761959983599009
+      }
+    },
+    {
+      "k": 5,
+      "features": [
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_43",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.5074196372978592,
+        "validation": 0.36193239981153713,
+        "test": 0.36236765106574764
+      }
+    },
+    {
+      "k": 6,
+      "features": [
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_43",
+        "feature_49",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.5079610305860024,
+        "validation": 0.3618650176338341,
+        "test": 0.36378123077453905
+      }
+    },
+    {
+      "k": 7,
+      "features": [
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_43",
+        "feature_47",
+        "feature_49",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.6828373002833734,
+        "validation": 0.5451243175348442,
+        "test": 0.4865128895802505
+      }
+    },
+    {
+      "k": 8,
+      "features": [
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_33",
+        "feature_43",
+        "feature_47",
+        "feature_49",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.6838399684363534,
+        "validation": 0.5451243175348442,
+        "test": 0.486010483759301
+      }
+    },
+    {
+      "k": 9,
+      "features": [
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_33",
+        "feature_43",
+        "feature_47",
+        "feature_49",
+        "feature_50"
+      ],
+      "average_precision": {
+        "train": 0.6836191696574315,
+        "validation": 0.5451243175348442,
+        "test": 0.48555844769717715
+      }
+    },
+    {
+      "k": 10,
+      "features": [
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_33",
+        "feature_43",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6837907227293853,
+        "validation": 0.5475285728539931,
+        "test": 0.48287023482673885
+      }
+    },
+    {
+      "k": 11,
+      "features": [
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_33",
+        "feature_43",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6840217192694529,
+        "validation": 0.5433573037994843,
+        "test": 0.48887394153764197
+      }
+    },
+    {
+      "k": 12,
+      "features": [
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_30",
+        "feature_33",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6958345807651971,
+        "validation": 0.5501850524322429,
+        "test": 0.47370082141521286
+      }
+    },
+    {
+      "k": 13,
+      "features": [
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6955608219616887,
+        "validation": 0.5496443153885215,
+        "test": 0.4736843934612387
+      }
+    },
+    {
+      "k": 14,
+      "features": [
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_41",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6805291253233643,
+        "validation": 0.5730899076719518,
+        "test": 0.44873631531009517
+      }
+    },
+    {
+      "k": 15,
+      "features": [
+        "feature_07",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_41",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6807740791379384,
+        "validation": 0.5730899076719518,
+        "test": 0.44873631531009517
+      }
+    },
+    {
+      "k": 16,
+      "features": [
+        "feature_07",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_41",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6808051087380018,
+        "validation": 0.5627460162692368,
+        "test": 0.44232277699260036
+      }
+    },
+    {
+      "k": 17,
+      "features": [
+        "feature_07",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_41",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6866784455476956,
+        "validation": 0.580388901308588,
+        "test": 0.44830941790203505
+      }
+    },
+    {
+      "k": 18,
+      "features": [
+        "feature_07",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_41",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6866784455476956,
+        "validation": 0.542388901308588,
+        "test": 0.4595594179020351
+      }
+    },
+    {
+      "k": 19,
+      "features": [
+        "feature_07",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6818592834636013,
+        "validation": 0.5806011528603511,
+        "test": 0.4542919615482897
+      }
+    },
+    {
+      "k": 20,
+      "features": [
+        "feature_07",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6817719511254765,
+        "validation": 0.5766011528603511,
+        "test": 0.45043877205485633
+      }
+    },
+    {
+      "k": 21,
+      "features": [
+        "feature_07",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6823009952494206,
+        "validation": 0.5926316939602095,
+        "test": 0.4438856754984424
+      }
+    },
+    {
+      "k": 22,
+      "features": [
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6821947665252873,
+        "validation": 0.5806626755644176,
+        "test": 0.44732976837308397
+      }
+    },
+    {
+      "k": 23,
+      "features": [
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6833578293573175,
+        "validation": 0.5535393463902609,
+        "test": 0.44051707954859826
+      }
+    },
+    {
+      "k": 24,
+      "features": [
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6832666092559554,
+        "validation": 0.5663053148005232,
+        "test": 0.4332905048237935
+      }
+    },
+    {
+      "k": 25,
+      "features": [
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6865402196513917,
+        "validation": 0.576932973628991,
+        "test": 0.48352898092309027
+      }
+    },
+    {
+      "k": 26,
+      "features": [
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6892302090797818,
+        "validation": 0.5404542050899187,
+        "test": 0.49202143765749384
+      }
+    },
+    {
+      "k": 27,
+      "features": [
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6892302090797818,
+        "validation": 0.5782077292114631,
+        "test": 0.47471990724187485
+      }
+    },
+    {
+      "k": 28,
+      "features": [
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_18",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6892302090797818,
+        "validation": 0.5666428791609457,
+        "test": 0.48443161054924266
+      }
+    },
+    {
+      "k": 29,
+      "features": [
+        "feature_02",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_18",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.6874323228976349,
+        "validation": 0.5542975240400282,
+        "test": 0.46068624389117385
+      }
+    },
+    {
+      "k": 30,
+      "features": [
+        "feature_02",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_17",
+        "feature_18",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.684689499346147,
+        "validation": 0.559025668974856,
+        "test": 0.4329647194154609
+      }
+    },
+    {
+      "k": 31,
+      "features": [
+        "feature_02",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7281609177133543,
+        "validation": 0.5718090566524157,
+        "test": 0.4834555892856244
+      }
+    },
+    {
+      "k": 32,
+      "features": [
+        "feature_02",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7284674132901416,
+        "validation": 0.5726267865590065,
+        "test": 0.4843263567355178
+      }
+    },
+    {
+      "k": 33,
+      "features": [
+        "feature_02",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7277452419914432,
+        "validation": 0.5681755183423044,
+        "test": 0.4814730660242575
+      }
+    },
+    {
+      "k": 34,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7278236364742652,
+        "validation": 0.5719075252668742,
+        "test": 0.48190644094196644
+      }
+    },
+    {
+      "k": 35,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_24",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.727889527849779,
+        "validation": 0.5716528196248116,
+        "test": 0.48178436211392317
+      }
+    },
+    {
+      "k": 36,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7278236364742652,
+        "validation": 0.5722924251473096,
+        "test": 0.4836242269291253
+      }
+    },
+    {
+      "k": 37,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7277452419914432,
+        "validation": 0.5720726788802506,
+        "test": 0.483741205538751
+      }
+    },
+    {
+      "k": 38,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7278756210579069,
+        "validation": 0.5722976614373199,
+        "test": 0.48190837970711664
+      }
+    },
+    {
+      "k": 39,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7278756210579069,
+        "validation": 0.5741398656172281,
+        "test": 0.48279930785569525
+      }
+    },
+    {
+      "k": 40,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_56",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7279626267257269,
+        "validation": 0.5481604079657254,
+        "test": 0.4811576104126124
+      }
+    },
+    {
+      "k": 41,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7281438127858382,
+        "validation": 0.5448147013574669,
+        "test": 0.4752218030463923
+      }
+    },
+    {
+      "k": 42,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.72790233261174,
+        "validation": 0.568748108146566,
+        "test": 0.47556837109832595
+      }
+    },
+    {
+      "k": 43,
+      "features": [
+        "feature_02",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7171815775940102,
+        "validation": 0.5559544314270559,
+        "test": 0.47110050369654866
+      }
+    },
+    {
+      "k": 44,
+      "features": [
+        "feature_02",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7163146612791615,
+        "validation": 0.5601933157515343,
+        "test": 0.4712839828315596
+      }
+    },
+    {
+      "k": 45,
+      "features": [
+        "feature_02",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_29",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7163146612791615,
+        "validation": 0.5561264859287924,
+        "test": 0.47110050369654866
+      }
+    },
+    {
+      "k": 46,
+      "features": [
+        "feature_02",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_29",
+        "feature_30",
+        "feature_33",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7172586178359475,
+        "validation": 0.5559544314270559,
+        "test": 0.47110050369654866
+      }
+    },
+    {
+      "k": 47,
+      "features": [
+        "feature_02",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_29",
+        "feature_30",
+        "feature_33",
+        "feature_34",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7163146612791615,
+        "validation": 0.5559468336044661,
+        "test": 0.467675924223501
+      }
+    },
+    {
+      "k": 48,
+      "features": [
+        "feature_02",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_33",
+        "feature_34",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7163146612791615,
+        "validation": 0.5554862811088426,
+        "test": 0.4712942258473892
+      }
+    },
+    {
+      "k": 49,
+      "features": [
+        "feature_02",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_33",
+        "feature_34",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7171815775940102,
+        "validation": 0.5558164003700681,
+        "test": 0.47124745710156657
+      }
+    },
+    {
+      "k": 50,
+      "features": [
+        "feature_02",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_33",
+        "feature_34",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7170548662177312,
+        "validation": 0.5558410647522651,
+        "test": 0.4674904038615101
+      }
+    },
+    {
+      "k": 51,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_33",
+        "feature_34",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7172080617403636,
+        "validation": 0.5574723532059229,
+        "test": 0.46892552482953254
+      }
+    },
+    {
+      "k": 52,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_33",
+        "feature_34",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7162512083484087,
+        "validation": 0.5559659225774087,
+        "test": 0.46743214867537763
+      }
+    },
+    {
+      "k": 53,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7162580992466143,
+        "validation": 0.555907496243524,
+        "test": 0.46743214867537763
+      }
+    },
+    {
+      "k": 54,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7171310214984263,
+        "validation": 0.5556896739536473,
+        "test": 0.46743214867537763
+      }
+    },
+    {
+      "k": 55,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_15",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7172020558034002,
+        "validation": 0.5560359296031157,
+        "test": 0.4674904038615101
+      }
+    },
+    {
+      "k": 56,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_09",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_15",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7171951649051946,
+        "validation": 0.5570962673602406,
+        "test": 0.46892552482953254
+      }
+    },
+    {
+      "k": 57,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_08",
+        "feature_09",
+        "feature_10",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_15",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7162512083484087,
+        "validation": 0.559972150997461,
+        "test": 0.4674904038615101
+      }
+    },
+    {
+      "k": 58,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_08",
+        "feature_09",
+        "feature_10",
+        "feature_11",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_15",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7163282485903462,
+        "validation": 0.5599127411999677,
+        "test": 0.4674904038615101
+      }
+    },
+    {
+      "k": 59,
+      "features": [
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_08",
+        "feature_09",
+        "feature_10",
+        "feature_11",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_15",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_39",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7162512083484087,
+        "validation": 0.5556896739536473,
+        "test": 0.46743214867537763
+      }
+    },
+    {
+      "k": 60,
+      "features": [
+        "feature_01",
+        "feature_02",
+        "feature_03",
+        "feature_04",
+        "feature_05",
+        "feature_06",
+        "feature_07",
+        "feature_08",
+        "feature_09",
+        "feature_10",
+        "feature_11",
+        "feature_12",
+        "feature_13",
+        "feature_14",
+        "feature_15",
+        "feature_16",
+        "feature_17",
+        "feature_18",
+        "feature_19",
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_39",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "feature_51",
+        "feature_52",
+        "feature_53",
+        "feature_54",
+        "feature_55",
+        "feature_56",
+        "feature_57",
+        "feature_58",
+        "feature_59",
+        "feature_60"
+      ],
+      "average_precision": {
+        "train": 0.7162641051835776,
+        "validation": 0.5559659225774087,
+        "test": 0.46743214867537763
+      }
+    }
+  ],
+  "best_k": 21
+}
