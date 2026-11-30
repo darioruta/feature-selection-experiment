@@ -1,5 +1,34 @@
 # Working history
 
+## Project overview
+
+A reproducible Python project for binary classification with a Gini decision tree. The synthetic dataset has 5,000 samples, 60 numeric features, and 5% positives. It mixes 8 informative, 8 redundant, and 44 noise features.
+
+## Goal
+
+Learn how to fit and evaluate a classifier on imbalanced data, compare feature rankings from different methods, and see how selecting fewer features affects held-out average precision (AP).
+
+## Plan
+
+1. Create the `feature-selection` Conda environment, pin dependencies, and generate the dataset in `data/`.
+2. Make stratified train, validation, and test splits. Tune a Gini tree by validation AP and record AP and ROC AUC on all three splits.
+3. Rank features by fitting one tree per feature, first with fixed settings and then with independent tuning. Evaluate cumulative top-k subsets. Explain the full tree with positive-class Tree SHAP and compare its ranking with both univariate rankings.
+4. Extract embedded Gini importance from the optimal Phase 2 tree. Compare it with SHAP and both univariate rankings.
+
+## Main findings
+
+- The full tree was selected from 24 configurations. It used balanced class weights, at least 25 samples per leaf, and no depth cap. Test ROC AUC was 0.8638. The AP baseline was 0.0500. [Phase 2 metrics](results/decision_tree_metrics.json)
+- Independent tuning changed 58 of 60 single-feature ranks. Using the new ranking with fixed settings raised validation AP and lowered test AP versus the original subset. Tuning each subset gave the highest test AP among the validation-selected models shown below. [Tuned results](results/feature_ranking_1_tuned.json)
+
+| Model selected by validation AP | Features | Validation AP | Test AP |
+|---|---:|---:|---:|
+| Full Phase 2 tree | 60 | 0.5560 | 0.4674 |
+| Original univariate ranking, fixed settings | 21 | 0.5926 | 0.4439 |
+| Tuned univariate ranking, fixed subset settings | 25 | 0.6143 | 0.4112 |
+| Tuned univariate ranking, tuned per subset | 10 | 0.6592 | 0.5949 |
+
+- SHAP shared 3 of its top 10 features with each univariate ranking. SHAP and Gini ranked the same five features first in the same order, led by `feature_47`. They shared 8 of their top 10, with a Spearman correlation of 0.997. The top five accounted for 78.5% of weighted Gini impurity reduction. [SHAP comparison](results/feature_ranking_shap.json) · [Gini comparison](results/feature_ranking_gini.json)
+
 ## 2026-11-30 · Phase 1
 
 1. Checked the workspace and confirmed Conda was available. Python.org listed Python 3.15.2 as the latest stable release.
