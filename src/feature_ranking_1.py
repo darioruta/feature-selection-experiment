@@ -9,7 +9,7 @@ from joblib import Parallel, delayed
 from sklearn.metrics import average_precision_score
 from sklearn.tree import DecisionTreeClassifier
 
-from decision_tree import CLASS_WEIGHTS, MAX_DEPTHS, PLOTS_DIR, RESULTS_DIR, load_splits
+from src.decision_tree import CLASS_WEIGHTS, MAX_DEPTHS, PLOTS_DIR, RESULTS_DIR, load_splits
 
 
 TUNING_LEAF_SIZES = [2, 5, 10, 25, 50]
@@ -122,7 +122,7 @@ def save_performance_plot(top_k_results, best_subset, filename, title, ymax=None
 def load_tree_params():
     tuning_path = RESULTS_DIR / "decision_tree_metrics.json"
     if not tuning_path.is_file():
-        raise SystemExit("Run python -m decision_tree first to generate the Phase 2 metrics.")
+        raise SystemExit("Run python -m src.decision_tree first to generate the Phase 2 metrics.")
     tuning_results = json.loads(tuning_path.read_text(encoding="utf-8"))
     return tuning_results["best_trial"]["parameters"]
 
@@ -183,7 +183,7 @@ def main():
 def run_tuned(jobs):
     original_path = RESULTS_DIR / "feature_ranking_1.json"
     if not original_path.is_file():
-        raise SystemExit("Run python -m feature_ranking_1 first to generate the original ranking.")
+        raise SystemExit("Run python -m src.feature_ranking_1 first to generate the original ranking.")
     original = json.loads(original_path.read_text(encoding="utf-8"))
     tree_params = load_tree_params()
     splits = load_splits()

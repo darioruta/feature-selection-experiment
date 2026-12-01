@@ -18,7 +18,7 @@ from sklearn.tree import DecisionTreeClassifier
 from data.generate_dataset import DEFAULT_OUTPUT, RANDOM_SEED
 
 
-RESULTS_DIR = Path(__file__).resolve().parent / "results"
+RESULTS_DIR = Path(__file__).resolve().parent.parent / "results"
 PLOTS_DIR = RESULTS_DIR / "plots"
 MAX_DEPTHS = [3, 5, 8, None]
 MIN_SAMPLES_LEAVES = [2, 10, 25]

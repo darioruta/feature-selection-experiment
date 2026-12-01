@@ -9,8 +9,8 @@ from scipy.stats import rankdata, spearmanr
 from sklearn.tree import DecisionTreeClassifier
 
 from data.generate_dataset import RANDOM_SEED
-from decision_tree import PLOTS_DIR, RESULTS_DIR, load_splits
-from feature_ranking_1 import load_tree_params
+from src.decision_tree import PLOTS_DIR, RESULTS_DIR, load_splits
+from src.feature_ranking_1 import load_tree_params
 
 
 UNIVARIATE_REPORTS = {
@@ -27,7 +27,7 @@ def compare_rankings(ranking):
     for method, filename in UNIVARIATE_REPORTS.items():
         path = RESULTS_DIR / filename
         if not path.is_file():
-            command = "python -m feature_ranking_1" if method == "fixed" else "python -m feature_ranking_1 --tuned"
+            command = "python -m src.feature_ranking_1" if method == "fixed" else "python -m src.feature_ranking_1 --tuned"
             raise SystemExit(f"Run {command} first to generate {filename}.")
         report = json.loads(path.read_text(encoding="utf-8"))
         univariate = report["single_feature_ranking"]

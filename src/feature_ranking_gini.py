@@ -7,8 +7,8 @@ import pandas as pd
 from matplotlib.ticker import PercentFormatter
 from sklearn.tree import DecisionTreeClassifier
 
-from decision_tree import PLOTS_DIR, RESULTS_DIR, load_splits
-from feature_ranking_1 import load_tree_params
+from src.decision_tree import PLOTS_DIR, RESULTS_DIR, load_splits
+from src.feature_ranking_1 import load_tree_params
 
 
 ZERO_TOLERANCE = 1e-12

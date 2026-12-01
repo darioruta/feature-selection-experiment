@@ -48,7 +48,7 @@ Regenerate from the project root with `conda run -n feature-selection python -B 
 5. Saved all scores to `results/decision_tree_metrics.json` and three plots to `results/plots/`. Verified split sizes, class balance, trial scores, and dependency pins.
 6. Moved the dataset generator to `data/` and updated the model import and regeneration command. Verified that the regenerated CSV and decision tree metrics match the existing files.
 
-Rerun from the project root with `conda run -n feature-selection python -B -m decision_tree`.
+Rerun from the project root with `conda run -n feature-selection python -B -m src.decision_tree`.
 
 ## 2026-11-30 · Phase 3.1
 
@@ -57,7 +57,7 @@ Rerun from the project root with `conda run -n feature-selection python -B -m de
 3. Saved results to `results/feature_ranking_1.json` and two `univariate_*.png` plots. The best validation subset had 21 features (validation AP 0.5926, test AP 0.4439).
 4. Verified all 120 fits, the plots, and the exact match between the 60-feature scores and Phase 2.
 
-Rerun from the project root with `conda run -n feature-selection python -B -m feature_ranking_1`.
+Rerun from the project root with `conda run -n feature-selection python -B -m src.feature_ranking_1`.
 
 ### Phase 3.1 tuning follow-up
 
@@ -67,7 +67,7 @@ Rerun from the project root with `conda run -n feature-selection python -B -m fe
 4. Found 58 rank changes. The new ranking with fixed settings selected 25 features (validation AP 0.6143, test AP 0.4112). Per-subset tuning selected 10 features (validation AP 0.6592, test AP 0.5949).
 5. Verified all 180 reported models and that the original results reproduce byte for byte.
 
-Run the tuning follow-up with `conda run -n feature-selection python -B -m feature_ranking_1 --tuned`.
+Run the tuning follow-up with `conda run -n feature-selection python -B -m src.feature_ranking_1 --tuned`.
 
 ## 2026-11-30 · Phase 3.2
 
@@ -76,7 +76,7 @@ Run the tuning follow-up with `conda run -n feature-selection python -B -m featu
 3. Compared both Phase 3.1 rankings by Spearman correlation and top-k overlap. Each shared 3 of its top 10 features with SHAP. The correlations were 0.303 (fixed) and 0.275 (tuned).
 4. Verified the scores, average ranks for ties, and waterfall prediction. Saved the full comparison to `results/feature_ranking_shap.json`.
 
-Run from the project root with `conda run -n feature-selection python -B -m feature_ranking_shap`.
+Run from the project root with `conda run -n feature-selection python -B -m src.feature_ranking_shap`.
 
 ## 2026-11-30 · Phase 4
 
@@ -85,4 +85,4 @@ Run from the project root with `conda run -n feature-selection python -B -m feat
 3. Found 19 features with measurable importance. The top five explain 78.5% of weighted impurity reduction. Gini and SHAP share 8 top-10 features.
 4. Verified the Phase 2 metrics, reconstructed the weighted impurity reductions, and checked the comparison heatmap and ranking plot.
 
-Run from the project root with `conda run -n feature-selection python -B -m feature_ranking_gini`.
+Run from the project root with `conda run -n feature-selection python -B -m src.feature_ranking_gini`.
